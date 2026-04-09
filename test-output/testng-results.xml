@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-08T22:32:17 IST" name="Default suite" finished-at="2026-04-08T22:32:49 IST" duration-ms="31230">
+    <groups>
+    </groups>
+    <test started-at="2026-04-08T22:32:17 IST" name="Default test" finished-at="2026-04-08T22:32:49 IST" duration-ms="31230">
+      <class name="qalabsautomationframework.testcase.testng1">
+        <test-method is-config="true" signature="browserLaunch()[pri:0, instance:qalabsautomationframework.testcase.testng1@13b6aecc]" started-at="2026-04-08T22:32:17 IST" name="browserLaunch" finished-at="2026-04-08T22:32:24 IST" duration-ms="6139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserLaunch -->
+        <test-method signature="Login()[pri:0, instance:qalabsautomationframework.testcase.testng1@13b6aecc]" started-at="2026-04-08T22:32:24 IST" name="Login" finished-at="2026-04-08T22:32:32 IST" duration-ms="8679" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="CreateLead()[pri:1, instance:qalabsautomationframework.testcase.testng1@13b6aecc]" started-at="2026-04-08T22:32:32 IST" name="CreateLead" finished-at="2026-04-08T22:32:37 IST" duration-ms="4687" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateLead -->
+        <test-method signature="Overview()[pri:2, instance:qalabsautomationframework.testcase.testng1@13b6aecc]" started-at="2026-04-08T22:32:37 IST" name="Overview" finished-at="2026-04-08T22:32:48 IST" duration-ms="11402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Overview -->
+        <test-method is-config="true" signature="closed()[pri:0, instance:qalabsautomationframework.testcase.testng1@13b6aecc]" started-at="2026-04-08T22:32:48 IST" name="closed" finished-at="2026-04-08T22:32:49 IST" duration-ms="235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closed -->
+      </class> <!-- qalabsautomationframework.testcase.testng1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
